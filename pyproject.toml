@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-quik"
+version = "0.1.0"
+description = "MCP server for QUIK terminal via QUIKSharp (portfolio, orders, FORTS, options)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+  "mcp[cli]>=1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/SergeyGvozdev/mcp-quik"
+Repository = "https://github.com/SergeyGvozdev/mcp-quik"
+Issues = "https://github.com/SergeyGvozdev/mcp-quik/issues"
+
+[project.scripts]
+mcp-quik = "mcp_quik.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+
+# Local runs / logs (do not publish)
+scripts/_*
+_quik_connection_run.log
+!scripts/test_quik_connection.py
+!scripts/place_market_order.py
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*

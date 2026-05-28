@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "quik": {
+      "command": "C:\\path\\to\\venv\\Scripts\\python.exe",
+      "args": ["-m", "mcp_quik.server"],
+      "cwd": "C:\\path\\to\\mcp-quik",
+      "env": {
+        "QUIK_HOST": "127.0.0.1",
+        "QUIK_REQUESTS_PORT": "34130",
+        "QUIK_CALLBACKS_PORT": "34131",
+        "QUIK_CLIENT_CODE": "YOUR_CLIENT_CODE",
+        "QUIK_ACCOUNT": "YOUR_ACCOUNT",
+        "QUIK_FIRM_ID": "YOUR_FIRM_ID",
+        "QUIK_FORTS_TRDACCID": "YOUR_FORTS_TRDACCID"
+      }
+    }
+  }
+}
